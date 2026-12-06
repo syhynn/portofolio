@@ -6,7 +6,7 @@
     <title>Syahrul Putra Mulyana | Creative Portfolio</title>
     <link rel="icon" type="image/png" href="favicon.png">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     
@@ -43,7 +43,7 @@
     <nav class="fixed w-full z-50 glass-panel border-b border-white/10 transition-all duration-300" id="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
-                <div class="flex-shrink-0 font-bold text-xl tracking-tighter">
+                <div class="flex-shrink-0 font-bold text-xl tracking-tighter text-white md:text-slate-900">
                     Hello!<span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-blue-400"></span>
                 </div>
                 
@@ -71,39 +71,38 @@
             </div>
         </div>
 
-        <div id="mobile-menu" class="md:hidden hidden bg-black/95 backdrop-blur-xl border-b border-white/10 absolute w-full left-0 top-20 shadow-2xl transition-all duration-300">
-            <div class="px-4 pt-2 pb-6 space-y-2">
-                <a href="#home" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Beranda</a>
-                <a href="#tentang" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Tentang Saya</a>
-                <a href="#pendidikan" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Pendidikan</a>
-                <a href="#software" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Software</a>
-                <a href="#experience" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Pengalaman</a>
-                <a href="#portofolio" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Portofolio</a>
+        <div id="mobile-menu" class="md:hidden bg-black/95 backdrop-blur-xl border-b border-white/10 rounded-b-3xl overflow-hidden absolute w-full left-0 top-20 shadow-2xl">
+            <div class="px-0 pt-2 pb-6 space-y-2">
+                <a href="#home" class="mobile-link block px-4 py-3 text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Beranda</a>
+                <a href="#tentang" class="mobile-link block px-4 py-3 text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Tentang Saya</a>
+                <a href="#pendidikan" class="mobile-link block px-4 py-3 text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Pendidikan</a>
+                <a href="#software" class="mobile-link block px-4 py-3 text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Software</a>
+                <a href="#experience" class="mobile-link block px-4 py-3 text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Pengalaman</a>
+                <a href="#portofolio" class="mobile-link block px-4 py-3 text-base font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Portofolio</a>
                 
-                <a href="https://wa.me/62895366966056" target="_blank" class="block w-full text-center mt-6 bg-gray-700 hover:bg-gray-600 text-white px-5 py-3.5 rounded-xl text-base font-semibold shadow-[0_5px_15px_rgba(0,0,0,0.3)] hover:shadow-[0_5px_20px_rgba(0,0,0,0.5)]">
+                <a href="https://wa.me/62895366966056" target="_blank" class="hidden w-full text-center mt-6 bg-gray-700 hover:bg-gray-600 text-white px-5 py-3.5 text-base font-semibold shadow-[0_5px_15px_rgba(0,0,0,0.3)] hover:shadow-[0_5px_20px_rgba(0,0,0,0.5)]">
                     Mari Diskusi
                 </a>
             </div>
         </div>
     </nav>
 
-    <section id="home" class="relative w-full min-h-screen flex flex-col md:flex-row items-center bg-white overflow-hidden">
-        <div class="absolute top-0 right-0 w-full h-[60vh] md:h-full md:w-[60%] z-0 pointer-events-none">
+    <section id="home" class="relative w-full min-h-[100svh] md:min-h-screen flex flex-col md:flex-row items-center bg-white overflow-hidden">
+        <div class="hidden md:block absolute top-0 right-0 w-full h-[60vh] md:h-full md:w-[60%] z-0 pointer-events-none">
             <div class="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent z-10 hidden md:block"></div>
-            <div class="absolute inset-0 bg-gradient-to-t from-white via-white/90 to-transparent z-10 md:hidden"></div>
-            <img src="../portofolio/UPDATE/GAMBAR HERO.svg" alt="Hero Background" class="w-full h-full object-cover object-top md:object-right" />
+            <img src="assets/images/hero.webp" alt="Hero Background" class="w-full h-full object-cover object-top md:object-right" />
         </div>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 w-full flex flex-col justify-end md:justify-center min-h-screen md:min-h-0 pt-[45vh] pb-16 md:pt-0 md:pb-0">
-            <div class="w-full md:w-1/2 text-left">
-                <h1 class="text-4xl sm:text-5xl md:text-7xl font-black tracking-tight mb-4 md:mb-6 leading-tight text-black hero-animate d-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 w-full flex flex-col justify-center min-h-[100svh] md:min-h-0 pt-20 md:pt-0">
+            <div class="w-full md:w-1/2 text-center md:text-left">
+                <h1 class="text-[40px] sm:text-5xl md:text-7xl font-black tracking-tight mb-4 md:mb-6 leading-tight text-black hero-animate d-300">
                     Konten Kreatif & <br class="hidden sm:block" /> Strategi Digital Marketing.
                 </h1>
-                <p class="mt-4 text-lg md:text-xl text-gray-800 md:text-gray-700 mb-8 md:mb-10 leading-relaxed font-regular hero-animate d-500 max-w-xl">
+                <p class="mt-4 text-base sm:text-lg md:text-xl text-gray-800 md:text-gray-700 mb-8 md:mb-10 leading-relaxed font-regular hero-animate d-500 max-w-xl">
                     Saya <strong class="text-black font-semibold">Syahrul Putra Mulyana</strong>, Social Media Specialist yang siap membantu merek Anda berkembang melalui konten kreatif dan strategi digital berbasis data.
                 </p>
                 <div class="flex flex-col sm:flex-row justify-start items-center gap-4 hero-animate d-700 w-full">
-                    <a href="../portofolio/UPDATE/Update CV 2026.pdf" download="CV_Syahrul_Putra_Mulyana.pdf" class="w-full sm:w-auto px-6 py-3.5 md:px-8 md:py-4 bg-white text-[#374151] border-2 border-[#374151] rounded-full font-semibold text-base md:text-lg transition-all flex items-center justify-center gap-2 shadow-sm md:shadow-[0_5px_15px_rgba(0,0,0,0.1)] hover:bg-[#374151] hover:text-white hover:scale-105 hover:-translate-y-1">
+                    <a href="assets/docs/cv-2026.pdf" download="CV_Syahrul_Putra_Mulyana.pdf" class="w-full sm:w-auto px-6 py-3.5 md:px-8 md:py-4 bg-white text-[#374151] border-2 border-[#374151] rounded-full font-semibold text-base md:text-lg transition-all flex items-center justify-center gap-2 shadow-sm md:shadow-[0_5px_15px_rgba(0,0,0,0.1)] hover:bg-[#374151] hover:text-white hover:scale-105 hover:-translate-y-1">
                         <i class="fas fa-file-pdf text-lg md:text-xl"></i> Download CV
                     </a>
                     <a href="https://wa.me/62895366966056" target="_blank" class="w-full sm:w-auto px-6 py-3.5 md:px-8 md:py-4 bg-gray-800 text-white rounded-full font-semibold text-base md:text-lg transition-all flex items-center justify-center gap-2 shadow-sm md:shadow-[0_5px_15px_rgba(0,0,0,0.3)] hover:bg-gray-700 hover:scale-105 hover:-translate-y-1">
@@ -140,15 +139,15 @@
 
                     <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 mt-10 pt-8 border-t border-white/10" id="counter-section">
                         <div>
-                            <span class="block text-3xl md:text-4xl font-extrabold text-white mb-1"><span class="counter" data-target="3">0</span>+</span>
+                            <span class="block text-3xl md:text-4xl font-extrabold text-white mb-1"><span class="counter" data-target="4">0</span></span>
                             <span class="text-xs uppercase tracking-wider text-gray-400 font-medium">Tahun Pengalaman</span>
                         </div>
                         <div>
-                            <span class="block text-3xl md:text-4xl font-extrabold text-white mb-1"><span class="counter" data-target="10">0</span>+</span>
+                            <span class="block text-3xl md:text-4xl font-extrabold text-white mb-1"><span class="counter" data-target="15">0</span>+</span>
                             <span class="text-xs uppercase tracking-wider text-gray-400 font-medium">Brand Ditangani</span>
                         </div>
                         <div>
-                            <span class="block text-3xl md:text-4xl font-extrabold text-white mb-1"><span class="counter" data-target="200">0</span>+</span>
+                            <span class="block text-3xl md:text-4xl font-extrabold text-white mb-1"><span class="counter" data-target="600">0</span>+</span>
                             <span class="text-xs uppercase tracking-wider text-gray-400 font-medium">Tugas Selesai</span>
                         </div>
                     </div>
@@ -157,7 +156,7 @@
 
             <div class="lg:col-span-5 reveal-up order-1 lg:order-2">
                 <div class="relative w-full aspect-[4/5] rounded-3xl overflow-hidden photo-blend-container">
-                    <img loading="lazy" src="../portofolio/UPDATE/FOTO TENTANG.svg" alt="Syahrul Putra Mulyana - Social Media Specialist" class="w-full h-full object-cover filter grayscale contrast-125 hover:grayscale-0 transition-all duration-700">
+                    <img loading="lazy" src="assets/images/about.webp" alt="Syahrul Putra Mulyana - Social Media Specialist" class="w-full h-full object-cover filter grayscale contrast-125 hover:grayscale-0 transition-all duration-700">
                 </div>
             </div>
             </div>
@@ -228,27 +227,27 @@
                     <h4 class="text-slate-200 text-sm uppercase tracking-[0.2em] mb-8 text-center font-semibold">Creative Software</h4>
                     <div class="flex flex-wrap gap-1 md:gap-2 justify-center items-start">
                         <a href="https://instagram.com/canva" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#00C4CC] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/CANVA.svg" alt="Canva" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/canva.svg" alt="Canva" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Canva</span>
                         </a>
                         <a href="https://instagram.com/capcutapp" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-white hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/CAPCUT.svg" alt="CapCut" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/capcut.svg" alt="CapCut" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">CapCut</span>
                         </a>
                         <a href="https://instagram.com/photoshop" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#31A8FF] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/PHOTOSHOP.svg" alt="Photoshop" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/photoshop.svg" alt="Photoshop" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Photoshop</span>
                         </a>
                         <a href="https://www.adobe.com/id_en/products/illustrator/campaign/pricing.html" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#FF9A00] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/ILUSTRATOR.svg" alt="Illustrator" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/ilustrator.svg" alt="Illustrator" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Illustrator</span>
                         </a>
                         <a href="https://www.adobe.com/id_en/products/premiere/campaign/pricing.html" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#9999FF] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/PREMIER PRO.svg" alt="Premiere" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/premier-pro.svg" alt="Premiere" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Premiere</span>
                         </a>
                         <a href="https://www.coreldraw.com/en/" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#21C55E] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/CORELDRAW.svg" alt="CorelDraw" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/coreldraw.svg" alt="CorelDraw" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">CorelDraw</span>
                         </a>
                     </div>
@@ -258,43 +257,43 @@
                     <h4 class="text-slate-200 text-sm uppercase tracking-[0.2em] mb-8 text-center font-semibold">Management & Analytics</h4>
                     <div class="flex flex-wrap gap-1 md:gap-2 justify-center items-start">
                         <a href="https://docs.google.com/spreadsheets/d/1Rvl-tXXFAwzTRoun6Bl1RWcnmkhwLPDzdE_kOzKuegk/edit?hl=id&gid=0#gid=0" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#0F9D58] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/GOOGLE SHEET.svg" alt="Google Sheets" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/google-sheet.svg" alt="Google Sheets" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium text-center tracking-wide">Google Sheets</span>
                         </a>
                         <a href="https://docs.google.com/document/d/1KYAA0aZ-2a3NjaLR2DucUtTRd2uMJmQyKwLSqrEce5c/edit?hl=id&tab=t.0" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#4285F4] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/GOOGLE DOC.svg" alt="Google Docs" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/google-doc.svg" alt="Google Docs" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium text-center tracking-wide">Google Docs</span>
                         </a>
                         <a href="https://instagram.com/notionhq" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-white hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/NOTION.svg" alt="Notion" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/notion.svg" alt="Notion" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Notion</span>
                         </a>
                         <a href="https://instagram.com/meta" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#0668E1] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/META.svg" alt="Meta Business" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/meta.svg" alt="Meta Business" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium text-center tracking-wide">Meta Business</span>
                         </a>
                         <a href="https://www.instagram.com/milanoteapp/" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#31303B] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/MILANOTE.svg" alt="Milanote" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/milanote.svg" alt="Milanote" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Milanote</span>
                         </a>
                         <a href="https://www.tiktok.com/tiktokstudio/" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#FF0050] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/TIKTOK STUDIO.svg" alt="TikTok Studio" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/tiktok-studio.svg" alt="TikTok Studio" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium text-center tracking-wide">TikTok Studio</span>
                         </a>
                         <a href="https://ads.google.com?subid=xs-ip-gemini-adlc" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#3D8BD9] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/GOOGLE ADS.svg" alt="Google Ads" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/google-ads.svg" alt="Google Ads" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Google Ads</span>
                         </a>
                         <a href="https://instagram.com/mirohq" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#FFD02F] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/MIRO.svg" alt="Miro" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/miro.svg" alt="Miro" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Miro</span>
                         </a>
                         <a href="https://www.instagram.com/xmindhq" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#EB5D50] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/XMIND.svg" alt="XMind" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/xmind.svg" alt="XMind" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">XMind</span>
                         </a>
                         <a href="https://www.instagram.com/github" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#f5f5f5] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/GITHUB.svg" alt="Github" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/github.svg" alt="Github" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Github</span>
                         </a>
                     </div>
@@ -304,31 +303,31 @@
                     <h4 class="text-slate-200 text-sm uppercase tracking-[0.2em] mb-8 text-center font-semibold">Artificial Intelligence</h4>
                     <div class="flex flex-wrap gap-1 md:gap-2 justify-center items-start">
                         <a href="https://gemini.google.com/" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#8E75FF] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/GEMINI.png" alt="Gemini" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/gemini.png" alt="Gemini" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Gemini</span>
                         </a>
                         <a href="https://instagram.com/openai" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#10A37F] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/GPT.svg" alt="ChatGPT" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/gpt.svg" alt="ChatGPT" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">ChatGPT</span>
                         </a>
                         <a href="https://claude.ai/" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#D97757] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/CLAUDE.svg" alt="Claude" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/claude.svg" alt="Claude" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Claude</span>
                         </a>
                         <a href="https://instagram.com/meta" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#0668E1] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/META AI.svg" alt="Meta AI" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/meta-ai.svg" alt="Meta AI" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Meta AI</span>
                         </a>
                         <a href="https://x.com/deepseek_ai" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-[#3B82F6] hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/DEEPSEEK.svg" alt="DeepSeek" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/deepseek.svg" alt="DeepSeek" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">DeepSeek</span>
                         </a>
                         <a href="https://copilot.microsoft.com/" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-white hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/COPILOT.svg" alt="Copilot" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/copilot.svg" alt="Copilot" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Copilot</span>
                         </a>
                         <a href="https://instagram.com/midjourney" target="_blank" class="group/logo flex flex-col items-center gap-3 text-gray-500 hover:text-white hover:scale-110 hover:-translate-y-2 transition-all duration-300 w-24 md:w-28">
-                            <img loading="lazy" src="UPDATE/GAMBAR TOOLS SOFTWARE/MIDJOURNEY.svg" alt="Midjourney" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
+                            <img loading="lazy" src="assets/images/tools/midjourney.svg" alt="Midjourney" class="w-16 h-16 md:w-20 md:h-20 object-contain grayscale opacity-40 group-hover/logo:grayscale-0 group-hover/logo:opacity-100 transition-all duration-300">
                             <span class="text-sm md:text-base font-medium tracking-wide text-center">Midjourney</span>
                         </a>
                     </div>
@@ -346,37 +345,43 @@
 
             <div class="w-full flex flex-wrap items-center justify-center gap-6 sm:gap-8 md:gap-12 mt-8 md:mt-12">
                 <a href="https://www.tiktok.com/@telurkitaofficial" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[160px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
-                    <img loading="lazy" src="UPDATE/PENGALAMAN KERJA/LOGO TELURKITA.png" alt="Telur Kita" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(239,68,68,0.3)]">
+                    <img loading="lazy" src="assets/images/experience/telurkita.png" alt="Telur Kita" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(239,68,68,0.3)]">
                 </a>
                 <a href="https://www.instagram.com/mitramandiricompkdr" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[160px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
-                    <img loading="lazy" src="UPDATE/PENGALAMAN KERJA/LOGO MITRA MANDIRI.png" alt="Mitra Mandiri" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(59,130,246,0.3)]">
+                    <img loading="lazy" src="assets/images/experience/mitra-mandiri.png" alt="Mitra Mandiri" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(59,130,246,0.3)]">
                 </a>
                 <a href="https://www.instagram.com/ortidjoebakery/" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[160px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
-                    <img loading="lazy" src="UPDATE/PENGALAMAN KERJA/ORTIDJOE.png" alt="Ortidjoe Bakery" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(16,185,129,0.3)]">
+                    <img loading="lazy" src="assets/images/experience/ortidjoe.png" alt="Ortidjoe Bakery" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(16,185,129,0.3)]">
                 </a>
                 <a href="https://www.instagram.com/oasekedai_kampunginggris" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[150px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
-                    <img loading="lazy" src="UPDATE/PENGALAMAN KERJA/OASE CAFE.png" alt="Oase Cafe" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(245,158,11,0.3)]">
+                    <img loading="lazy" src="assets/images/experience/oase-cafe.png" alt="Oase Cafe" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(245,158,11,0.3)]">
                 </a>
                 <a href="https://instagram.com/homely_syariah" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[150px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
-                    <img loading="lazy" src="UPDATE/PENGALAMAN KERJA/HOMELY.png" alt="Homely Syariah" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(20,184,166,0.3)]">
+                    <img loading="lazy" src="assets/images/experience/homely.png" alt="Homely Syariah" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(20,184,166,0.3)]">
                 </a>
                 <a href="https://www.instagram.com/dibimbing_agency" target="_blank" class="group flex items-center justify-center aspect-square w-[80%] sm:w-[40%] md:w-full max-w-[240px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
-                    <img loading="lazy" src="UPDATE/PENGALAMAN KERJA/DIBIMBING.png" alt="DiBimbing Agency" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(99,102,241,0.3)]">
+                    <img loading="lazy" src="assets/images/experience/dibimbing.png" alt="DiBimbing Agency" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(99,102,241,0.3)]">
                 </a>
                 <a href="https://www.instagram.com/warungcidero" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[160px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
-                    <img loading="lazy" src="UPDATE/PENGALAMAN KERJA/CIDERO.png" alt="Warung Sambal Cidero" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(239,68,68,0.3)]">
+                    <img loading="lazy" src="assets/images/experience/cidero.png" alt="Warung Sambal Cidero" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(239,68,68,0.3)]">
                 </a>
                 <a href="https://www.instagram.com/kuemidaya" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[160px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
-                    <img loading="lazy" src="UPDATE/PENGALAMAN KERJA/MIDAYA.png" alt="Kue Midaya" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(99,102,241,0.3)]">
+                    <img loading="lazy" src="assets/images/experience/midaya.png" alt="Kue Midaya" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(99,102,241,0.3)]">
                 </a>
                 <a href="https://www.instagram.com/prfm.group" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[200px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
-                    <img loading="lazy" src="UPDATE/PENGALAMAN KERJA/LOGO PRFM.png" alt="Performance Group" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(99,102,241,0.3)]">
+                    <img loading="lazy" src="assets/images/experience/prfm.png" alt="Performance Group" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(99,102,241,0.3)]">
                 </a>
                 <a href="https://www.instagram.com/solusi.akademi" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[160px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
-                    <img loading="lazy" src="UPDATE/PENGALAMAN KERJA/SOLUSI.png" alt="Solusi Academy" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(99,102,241,0.3)]">
+                    <img loading="lazy" src="assets/images/experience/solusi.png" alt="Solusi Academy" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(99,102,241,0.3)]">
+                </a>
+                <a href="https://www.instagram.com/solusimobil_id" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[200px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
+                    <img loading="lazy" src="assets/images/experience/solusi-mobil.png" alt="Solusi Mobil" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(239,68,68,0.3)]">
+                </a>
+                <a href="https://www.instagram.com/solusimobil_homeservice" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[200px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
+                    <img loading="lazy" src="assets/images/experience/solusi-mobil-home-care.png" alt="Solusi Mobil Home Care" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(239,68,68,0.3)]">
                 </a>
                 <a href="https://www.instagram.com/miedjoetek" target="_blank" class="group flex items-center justify-center aspect-square w-[42%] sm:w-[25%] md:w-full max-w-[140px] p-2 transition-all duration-500 reveal-scale cursor-pointer">
-                    <img loading="lazy" src="UPDATE/PENGALAMAN KERJA/MIE DJOETEK.png" alt="Mie Djoetek" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(99,102,241,0.3)]">
+                    <img loading="lazy" src="assets/images/experience/mie-djoetek.png" alt="Mie Djoetek" class="w-full h-full object-contain filter grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110 drop-shadow-none group-hover:drop-shadow-[0_10px_20px_rgba(99,102,241,0.3)]">
                 </a>
             </div>
         </div> 
@@ -391,9 +396,9 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 
-                <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up">
+                <div id="porto-telurkita" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up">
                     <div class="aspect-[4/3] w-full overflow-hidden">
-                        <img loading="lazy" src="../../../portofolio/UPDATE/PORTOFOLIO/TELURKITA/JUDUL.png" alt="Telur Kita" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img loading="lazy" src="assets/images/projects/telurkita/cover.png" alt="Telur Kita" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-2xl font-bold text-white mb-3">Telur Kita</h3>
@@ -404,9 +409,9 @@
                     </div>
                 </div>
 
-                <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 100ms;">
+                <div id="porto-mitramandiri" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 100ms;">
                     <div class="aspect-[4/3] w-full overflow-hidden">
-                        <img loading="lazy" src="../../../portofolio/UPDATE/PORTOFOLIO/MITRA MANDIRI/JUDUL.png" alt="Mitra Mandiri" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img loading="lazy" src="assets/images/projects/mitra-mandiri/cover.png" alt="Mitra Mandiri" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-2xl font-bold text-white mb-3">Mitra Mandiri</h3>
@@ -417,9 +422,9 @@
                     </div>
                 </div>
 
-                <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 200ms;">
+                <div id="porto-oase" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 200ms;">
                     <div class="aspect-[4/3] w-full overflow-hidden">
-                        <img loading="lazy" src="../../../portofolio/UPDATE/PORTOFOLIO/OASE/JUDUL.png.png" alt="Oase Cafe" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img loading="lazy" src="assets/images/projects/oase/cover.png" alt="Oase Cafe" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-2xl font-bold text-white mb-3">Oase Cafe</h3>
@@ -430,9 +435,9 @@
                     </div>
                 </div>
 
-                <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 300ms;">
+                <div id="porto-homely" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 300ms;">
                     <div class="aspect-[4/3] w-full overflow-hidden">
-                        <img loading="lazy" src="../../../portofolio/UPDATE/PORTOFOLIO/HOMELY/JUDUL.png" alt="Homely Syariah" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img loading="lazy" src="assets/images/projects/homely/cover.png" alt="Homely Syariah" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-2xl font-bold text-white mb-3">Homely Syariah</h3>
@@ -443,9 +448,9 @@
                     </div>
                 </div>
 
-                <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
+                <div id="porto-ortidjoe" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
                     <div class="aspect-[4/3] w-full overflow-hidden">
-                        <img loading="lazy" src="../../../portofolio/UPDATE/PORTOFOLIO/ORTIDJOE/JUDUL.png" alt="Ortidjoe Bakery" class="w-full h-full object-contain hover:scale-105 transition-transform duration-500">
+                        <img loading="lazy" src="assets/images/projects/ortidjoe/cover.png" alt="Ortidjoe Bakery" class="w-full h-full object-contain hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-2xl font-bold text-white mb-3">Ortidjoe Bakery</h3>
@@ -456,9 +461,9 @@
                     </div>
                 </div>
 
-                <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
+                <div id="porto-dibimbing" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
                     <div class="aspect-[4/3] w-full overflow-hidden">
-                        <img loading="lazy" src="../../../portofolio/UPDATE/PORTOFOLIO/DIBIMBING/JUDUL.png" alt="DiBimbing Agency" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img loading="lazy" src="assets/images/projects/dibimbing/cover.png" alt="DiBimbing Agency" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-2xl font-bold text-white mb-3">DiBimbing Agency</h3>
@@ -469,9 +474,9 @@
                     </div>
                 </div>
 
-                <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
+                <div id="porto-cidero" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
                     <div class="aspect-[4/3] w-full overflow-hidden">
-                        <img loading="lazy" src="../../../portofolio/UPDATE/PORTOFOLIO/CIDERO/JUDUL.png" alt="Sambal Cidero" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img loading="lazy" src="assets/images/projects/cidero/cover.png" alt="Sambal Cidero" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-2xl font-bold text-white mb-3">Sambal Cidero</h3>
@@ -482,9 +487,9 @@
                     </div>
                 </div>
 
-                <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
+                <div id="porto-midaya" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
                     <div class="aspect-[4/3] w-full overflow-hidden">
-                        <img loading="lazy" src="../../../portofolio/UPDATE/PORTOFOLIO/MIDAYA/JUDUL.png" alt="Kue Midaya" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img loading="lazy" src="assets/images/projects/midaya/cover.png" alt="Kue Midaya" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-2xl font-bold text-white mb-3">Kue Midaya</h3>
@@ -495,9 +500,9 @@
                     </div>
                 </div>
 
-                <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
+                <div id="porto-prfm" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
                     <div class="aspect-[4/3] w-full overflow-hidden">
-                        <img loading="lazy" src="../../../portofolio/UPDATE/PORTOFOLIO/PRFM/JUDUL.png" alt="PRFM" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img loading="lazy" src="assets/images/projects/prfm/cover.png" alt="PRFM" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-2xl font-bold text-white mb-3">Performance Group</h3>
@@ -508,9 +513,9 @@
                     </div>
                 </div>
 
-                <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
+                <div id="porto-solusi" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
                     <div class="aspect-[4/3] w-full overflow-hidden">
-                        <img loading="lazy" src="../../../portofolio/UPDATE/PORTOFOLIO/SOLUSI/JUDUL.png" alt="Solusi Academy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img loading="lazy" src="assets/images/projects/solusi/cover.png" alt="Solusi Academy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-2xl font-bold text-white mb-3">Solusi Academy</h3>
@@ -521,9 +526,35 @@
                     </div>
                 </div>
 
-                <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
+                <div id="porto-solusi-mobil" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-white p-6">
+                        <img loading="lazy" src="assets/images/experience/solusi-mobil.png" alt="Solusi Mobil" class="w-full h-full object-contain hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-white mb-3">Solusi Mobil</h3>
+                        <p class="text-slate-300 text-sm mb-6 flex-grow leading-relaxed">
+                            Solusi Mobil adalah bengkel perawatan dan perbaikan mobil dengan tagline &ldquo;Solusi Perawatan Mobil Anda&rdquo;.
+                        </p>
+                        <a href="pages/page-solusi-mobil.html" class="inline-block text-center w-full px-4 py-3 bg-gray-700 hover:bg-emerald-500 text-white font-semibold rounded-xl transition-colors duration-300">Lihat Selengkapnya</a>
+                    </div>
+                </div>
+
+                <div id="porto-solusi-mobil-home-care" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-white p-6">
+                        <img loading="lazy" src="assets/images/experience/solusi-mobil-home-care.png" alt="Solusi Mobil Home Care" class="w-full h-full object-contain hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-white mb-3">Solusi Mobil Home Care</h3>
+                        <p class="text-slate-300 text-sm mb-6 flex-grow leading-relaxed">
+                            Solusi Mobil Home Care adalah layanan servis mobil dari Solusi Mobil yang datang langsung ke rumah pelanggan.
+                        </p>
+                        <a href="pages/page-solusi-mobil-home-care.html" class="inline-block text-center w-full px-4 py-3 bg-gray-700 hover:bg-emerald-500 text-white font-semibold rounded-xl transition-colors duration-300">Lihat Selengkapnya</a>
+                    </div>
+                </div>
+
+                <div id="porto-djoetek" class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 shadow-lg reveal-up" style="animation-delay: 400ms;">
                     <div class="aspect-[4/3] w-full overflow-hidden">
-                        <img loading="lazy" src="../../../portofolio/UPDATE/PORTOFOLIO/DJOETEK/JUDUL.png" alt="Mie Djoetek" class="w-full h-full object-contain hover:scale-105 transition-transform duration-500">
+                        <img loading="lazy" src="assets/images/projects/djoetek/cover.png" alt="Mie Djoetek" class="w-full h-full object-contain hover:scale-105 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-2xl font-bold text-white mb-3">Mie Djoetek</h3>
@@ -572,10 +603,10 @@
 
         <div class="flex flex-col items-center justify-center relative reveal-up d-500">
             <div class="flex flex-wrap justify-center gap-4 mb-8">
-                <a href="+62895366966056" class="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-white hover:border-brand-500 hover:bg-brand-500/20 transition-all duration-300 hover:-translate-y-1">
+                <a href="https://wa.me/62895366966056" target="_blank" rel="noopener" class="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-white hover:border-brand-500 hover:bg-brand-500/20 transition-all duration-300 hover:-translate-y-1">
                     <i class="fas fa-phone"></i>
                 </a>
-                <a href="syahrulptr19@gmail.com" class="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-white hover:border-brand-500 hover:bg-brand-500/20 transition-all duration-300 hover:-translate-y-1">
+                <a href="mailto:syahrulptr19@gmail.com" class="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-white hover:border-brand-500 hover:bg-brand-500/20 transition-all duration-300 hover:-translate-y-1">
                     <i class="fas fa-envelope"></i>
                 </a>
                 <a href="https://github.com/syhynn" class="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-white hover:border-brand-500 hover:bg-brand-500/20 transition-all duration-300 hover:-translate-y-1">
@@ -584,11 +615,14 @@
                 <a href="https://www.instagram.com/syhynn_" class="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-white hover:border-brand-500 hover:bg-brand-500/20 transition-all duration-300 hover:-translate-y-1">
                     <i class="fab fa-instagram"></i>
                 </a>
+                <a href="https://www.threads.com/@syhynn_" aria-label="Threads" class="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-white hover:border-brand-500 hover:bg-brand-500/20 transition-all duration-300 hover:-translate-y-1">
+                    <i class="fab fa-threads"></i>
+                </a>
             </div>
             <p class="text-sm text-slate-500 text-center px-12 md:px-0">
                 Dibuat oleh <span class="text-brand-500 font-semibold">Syahrul Putra Mulyana</span>, menggunakan <span class="text-blue-500 font-semibold">Tailwind CSS</span>.
             </p>
-            <a href="#home" class="absolute right-0 bottom-12 md:bottom-2 w-12 h-12 bg-brand-600 hover:bg-brand-500 text-white rounded-full flex items-center justify-center shadow-[0_0_15px_rgba(124,58,237,0.5)] transition-all duration-300 hover:scale-110 hover:-translate-y-2">
+            <a href="#home" class="hidden absolute right-0 md:right-20 bottom-12 md:bottom-2 w-12 h-12 bg-brand-600 hover:bg-brand-500 text-white rounded-full flex items-center justify-center shadow-[0_0_15px_rgba(124,58,237,0.5)] transition-all duration-300 hover:scale-110 hover:-translate-y-2">
                 <i class="fas fa-chevron-up text-lg"></i>
             </a>
         </div>
@@ -616,10 +650,10 @@
                     
                     const navbar = document.getElementById('navbar');
                     if (scrollY > 20) {
-                        navbar.classList.add('shadow-lg', 'bg-slate-900/80');
+                        navbar.classList.add('shadow-lg', 'bg-black/80');
                         navbar.classList.remove('bg-transparent');
                     } else {
-                        navbar.classList.remove('shadow-lg', 'bg-slate-900/80');
+                        navbar.classList.remove('shadow-lg', 'bg-black/80');
                         navbar.classList.add('bg-transparent');
                     }
                     isScrolling = false;
@@ -884,10 +918,10 @@
 
         if (btnMenu && mobileMenu) {
             btnMenu.addEventListener('click', () => {
-                mobileMenu.classList.toggle('hidden');
+                mobileMenu.classList.toggle('menu-open');
                 
                 if (iconMenu) {
-                    if(mobileMenu.classList.contains('hidden')){
+                    if(!mobileMenu.classList.contains('menu-open')){
                         iconMenu.classList.remove('fa-times');
                         iconMenu.classList.add('fa-bars');
                         iconMenu.style.transform = 'rotate(0deg)';
@@ -902,7 +936,7 @@
 
         mobileLinks.forEach(link => {
             link.addEventListener('click', () => {
-                if (mobileMenu) mobileMenu.classList.add('hidden');
+                if (mobileMenu) mobileMenu.classList.remove('menu-open');
                 if (iconMenu) {
                     iconMenu.classList.remove('fa-times');
                     iconMenu.classList.add('fa-bars');
@@ -913,5 +947,8 @@
         
     </script>
     <script src="script.js"></script>
+    <!-- Tombol WhatsApp melayang. Ikon: Font Awesome Free 6.5.1 (CC BY 4.0) -->
+    <a href="https://wa.me/62895366966056" target="_blank" rel="noopener" class="wa-float" aria-label="Chat WhatsApp" title="Chat WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg></a>
+    <button type="button" class="wa-float to-top" aria-label="Kembali ke atas" title="Kembali ke atas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M3.293 9.707a1 1 0 010-1.414l6-6a1 1 0 011.414 0l6 6a1 1 0 01-1.414 1.414L11 5.414V17a1 1 0 11-2 0V5.414L4.707 9.707a1 1 0 01-1.414 0z" clip-rule="evenodd"/></svg></button>
 </body>
 </html>

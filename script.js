@@ -41,3 +41,22 @@ document.addEventListener("DOMContentLoaded", function() {
         counterObserver.observe(counterSection);
     }
 });
+
+// --- TOMBOL MELAYANG: WhatsApp berganti jadi 'ke atas' saat footer (atau ujung halaman) terlihat ---
+document.addEventListener("DOMContentLoaded", function() {
+    const toTop = document.querySelector('.to-top');
+    if (!toTop) return;
+    const footer = document.querySelector('footer');
+
+    const update = () => {
+        const atBottom = footer
+            ? footer.getBoundingClientRect().top < window.innerHeight
+            : window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 80;
+        document.documentElement.classList.toggle('at-bottom', atBottom);
+    };
+
+    toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+});

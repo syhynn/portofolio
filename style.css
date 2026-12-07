@@ -358,6 +358,10 @@ body {
 #mobile-menu.menu-open .mobile-link:nth-child(4) { transition-delay: 0.28s, 0.28s, 0s, 0s; }
 #mobile-menu.menu-open .mobile-link:nth-child(5) { transition-delay: 0.34s, 0.34s, 0s, 0s; }
 #mobile-menu.menu-open .mobile-link:nth-child(6) { transition-delay: 0.40s, 0.40s, 0s, 0s; }
+/* item tersembunyi (mis. Pendidikan) tidak ikut dihitung: item sesudahnya maju satu jeda */
+#mobile-menu.menu-open .mobile-link.hidden ~ .mobile-link:nth-child(4) { transition-delay: 0.22s, 0.22s, 0s, 0s; }
+#mobile-menu.menu-open .mobile-link.hidden ~ .mobile-link:nth-child(5) { transition-delay: 0.28s, 0.28s, 0s, 0s; }
+#mobile-menu.menu-open .mobile-link.hidden ~ .mobile-link:nth-child(6) { transition-delay: 0.34s, 0.34s, 0s, 0s; }
 
 @media (prefers-reduced-motion: reduce) {
     #mobile-menu, #mobile-menu .mobile-link {
